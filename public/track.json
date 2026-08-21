@@ -1,0 +1,19 @@
+{
+  "nodes": [
+    { "id": "A", "x": 0.12, "y": 0.18, "meta": { "name": "Junction A" } },
+    { "id": "B", "x": 0.45, "y": 0.26, "meta": { "name": "Sector B" } },
+    { "id": "C", "x": 0.78, "y": 0.52, "meta": { "name": "Node C" } },
+    { "id": "D", "x": 0.34, "y": 0.74, "meta": { "name": "Loop D" } },
+    { "id": "E", "x": 0.88, "y": 0.18, "meta": { "name": "Yard E" } }
+  ],
+  "edges": [
+    { "id": "A-B", "from": "A", "to": "B", "type": "main" },
+    { "id": "B-C", "from": "B", "to": "C", "type": "main" },
+    { "id": "B-D", "from": "B", "to": "D", "type": "loop" },
+    { "id": "C-E", "from": "C", "to": "E", "type": "main" }
+  ],
+  "exampleTrains": [
+    { "id": "freight-1", "type": "freight", "path": ["A","B","D"], "speed": 0.00006 },
+    { "id": "express-1", "type": "express", "path": ["A","B","C","E"], "speed": 0.0003 }
+  ]
+}
